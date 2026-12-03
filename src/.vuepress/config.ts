@@ -37,5 +37,10 @@ export default defineUserConfig({
       return config
     }
   }),
-});
 
+  markdown: {
+    assets: {
+      absolutePathPrependBase: true
+    }
+  },
+});

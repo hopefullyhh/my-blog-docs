@@ -11,7 +11,8 @@ export default hopeTheme({
     url: "https://hopefullyhh.github.io/my-blog-docs/",
   },
 
-  logo: "/logo.jpg",
+  logo: "/logo.png",
+  navbarTitle: "林海听风语",
 
   favicon: "/favicon.ico",
 
@@ -40,6 +41,8 @@ export default hopeTheme({
   displayFooter: true,
 
   blog: {
+    avatar: "/avatar.jpg",
+    name: "林海听风语",
     description: "千里之行，始于足下",
     intro: "/portfolio.html",
     medias: {
@@ -101,6 +104,11 @@ export default hopeTheme({
     tabs: true,
     tasklist: true,
     vPre: true,
+
+    highlighter: {
+      type: "shiki",
+      collapsedLines: true,
+    },
 
     // 取消注释它们如果你需要 TeX 支持
     // math: {

@@ -3,9 +3,9 @@ home: true
 layout: Blog
 icon: house
 title: 主页
-heroImage: /logo.jpg
+heroImage: /logo.png
 heroText: 林海听风语
-bgImage: /bg.webp
+bgImage: /house-bg.jpg
 heroFullScreen: true
 tagline: 千里之行，始于足下
 projects:
