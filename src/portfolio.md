@@ -2,16 +2,11 @@
 home: true
 portfolio: true
 title: 个人档案
-icon: house
-welcome: 👋 你好，我是
+icon: game-icons:plague-doctor-profile
 name: 林海听风语
-
-
 titles:
-  - 我喜欢
-  - 吃饭
-  - 睡觉
-  - 打游戏
-
+  - 动漫、游戏、编程皆是生活
+bgImage: /portfolio-bg.jpg
+content: portfolio
 footer: false
 ---
