@@ -1,5 +1,5 @@
 import { defineUserConfig } from "vuepress";
-import { webpackBundler } from '@vuepress/bundler-webpack'
+import { webpackBundler } from "@vuepress/bundler-webpack";
 import theme from "./theme.js";
 
 export default defineUserConfig({
@@ -14,7 +14,7 @@ export default defineUserConfig({
       lang: "zh-CN",
       title: "林海听风语",
       description: "林海听风语的个人博客",
-    }
+    },
   },
 
   theme,
@@ -22,25 +22,25 @@ export default defineUserConfig({
   // 和 PWA 一起启用
   // shouldPrefetch: false,
 
- bundler: webpackBundler({
+  bundler: webpackBundler({
     chainWebpack: (config) => {
       config.module
-        .rule('scss')
-        .use('sass-loader')
-        .tap(options => ({
+        .rule("scss")
+        .use("sass-loader")
+        .tap((options) => ({
           ...options,
           sassOptions: {
             quietDeps: true,
-            silenceDeprecations: ['if-function']
-          }
-        }))
-      return config
-    }
+            silenceDeprecations: ["if-function"],
+          },
+        }));
+      return config;
+    },
   }),
 
   markdown: {
     assets: {
-      absolutePathPrependBase: true
-    }
+      absolutePathPrependBase: true,
+    },
   },
 });

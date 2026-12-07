@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+
+# 构建产物和缓存
+src/.vuepress/dist/
+src/.vuepress/.temp/
+src/.vuepress/.cache/
+coverage/
+
+# 锁文件
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# 生成文件和压缩文件
+*.min.js
+*.min.css
+
+# Husky 生成目录
+.husky/_/
+
+# 静态资源
+src/.vuepress/public/assets/
+
+# 日志和临时文件
+*.log
+tmp/

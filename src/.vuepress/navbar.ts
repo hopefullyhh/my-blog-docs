@@ -1,9 +1,3 @@
 import { navbar } from "vuepress-theme-hope";
 
-export default navbar([
-  "/",
-
-  "/docs/",
-  
-  "/portfolio",
-]);
+export default navbar(["/", "/docs/", "/portfolio"]);

@@ -1,0 +1,7 @@
+{
+  "editor.formatOnPaste": true,
+  "editor.detectIndentation": false,
+  "editor.comments.insertSpace": true,
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode"
+}
