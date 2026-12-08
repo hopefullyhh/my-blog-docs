@@ -1,7 +1,7 @@
 ---
-title: 一个简短的自我介绍
-shortTile: 一个简短的自我介绍
-description: 这是自我搭建该站点以来的第一篇文章，不知道聊些啥，就随便说了
+title: 迟到的开篇：你好，我是林海听风语
+shortTitle: 关于我
+description: 拖延许久后终于搭起了自己的博客。这里会记录工作、学习和生活中的技术笔记与偶尔的碎碎念，也愿这些文字某天恰好帮到你。
 icon:
 isOriginal: true
 category:
